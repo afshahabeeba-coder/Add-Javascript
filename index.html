@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>My Web Page</title>
+<style>
+body{font-family:Arial,sans-serif;max-width:700px;margin:auto;padding:20px;background:#fff;color:#222}
+body.dark{background:#121212;color:#eee}
+input,textarea{display:block;width:100%;margin:6px 0;padding:8px;box-sizing:border-box}
+button{padding:8px 14px;cursor:pointer}
+#emailError{color:#d32f2f}
+#success{color:#2e7d32}
+#topBtn{position:fixed;right:20px;bottom:20px;display:none}
+section{min-height:420px}
+</style>
+</head>
+<body>
+<button id="themeBtn">Dark mode</button>
+<h1>My Web Page</h1>
+<section><h2>About me</h2><p>I am learning web development.</p></section>
+<section><h2>Contact</h2>
+<form id="contactForm" novalidate>
+<input id="name" placeholder="Your name">
+<input id="email" type="email" placeholder="Your email">
+<p id="emailError"></p>
+<textarea placeholder="Message"></textarea>
+<button type="submit">Send</button>
+<p id="success"></p>
+</form></section>
+<section><h2>Projects</h2><p>Projects will appear here.</p></section>
+<button id="topBtn">&#8593; Back to top</button>
+<script src="script.js"></script>
+</body>
+</html>
